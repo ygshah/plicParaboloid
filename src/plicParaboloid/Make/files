@@ -1,0 +1,4 @@
+plicParaboloidFit.C
+plicParaboloid.C
+
+LIB = $(FOAM_USER_LIBBIN)/libplicParaboloid

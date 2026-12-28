@@ -1,0 +1,27 @@
+#!/bin/sh
+#------------------------------------------------------------------------------
+#   =========                 |
+#   \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+#    \\    /   O peration     |
+#     \\  /    A nd           | www.openfoam.com
+#      \\/     M anipulation  |
+# -------------------------------------------------------------------------------
+#     Copyright (C) 2026 Yash Girish Shah
+# -------------------------------------------------------------------------------
+# License
+#     This file is part of plicParaboloid, an extension for OpenFOAM.
+#     Distributed under the GNU General Public License, version 3 or later.
+#     See COPYING for the full license text.
+#
+#     SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Description
+#     Remove the library and utility build products.
+#------------------------------------------------------------------------------
+
+set -eu
+cd "$(dirname "$0")"
+wclean applications/plicParaboloidFoam
+wclean libso src/plicParaboloid
+
+#------------------------------------------------------------------------------

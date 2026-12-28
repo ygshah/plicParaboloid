@@ -1,0 +1,35 @@
+#!/bin/sh
+#------------------------------------------------------------------------------
+#   =========                 |
+#   \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+#    \\    /   O peration     |
+#     \\  /    A nd           | www.openfoam.com
+#      \\/     M anipulation  |
+# -------------------------------------------------------------------------------
+#     Copyright (C) 2026 Yash Girish Shah
+# -------------------------------------------------------------------------------
+# License
+#     This file is part of plicParaboloid, an extension for OpenFOAM.
+#     Distributed under the GNU General Public License, version 3 or later.
+#     See COPYING for the full license text.
+#
+#     SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Description
+#     Build the curvature library and utility for OpenCFD v2606.
+#------------------------------------------------------------------------------
+
+set -eu
+cd "$(dirname "$0")"
+if ! command -v wmake >/dev/null 2>&1; then
+    echo "Source your OpenCFD OpenFOAM-v2606 etc/bashrc before building." >&2
+    exit 1
+fi
+if [ "${WM_PROJECT_VERSION:-}" != v2606 ] && [ "${WM_PROJECT_VERSION:-}" != 2606 ]; then
+    echo "Expected OpenCFD v2606, found ${WM_PROJECT_VERSION:-unset}." >&2
+    exit 1
+fi
+wmake libso src/plicParaboloid
+wmake applications/plicParaboloidFoam
+
+#------------------------------------------------------------------------------

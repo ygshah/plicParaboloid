@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use plicParaboloid in your work, please cite the software and the method paper listed below."
+title: "plicParaboloid: Geometric Interface Curvature Estimation on Three-Dimensional Meshes in OpenFOAM"
+type: software
+authors:
+  - given-names: Yash Girish
+    family-names: Shah
+    orcid: "https://orcid.org/0000-0002-8025-489X"
+version: "0.1.0"
+date-released: "2026-12-29"
+license: GPL-3.0-or-later
+abstract: >-
+  plicParaboloid is an open-source implementation of the paraboloid
+  fitting technique proposed by Jibben et al. (2019) for estimating
+  interface curvature from piecewise-linear interface reconstructions
+  (PLIC) on three-dimensional meshes. The implementation employs
+  polygon-integral least squares with column-scaled, pivoted QR
+  decomposition. The software provides a callable curvature estimation
+  library, a standalone post-processing utility, and numerical
+  diagnostics for assessing fit quality and stencil adequacy.
+  It is developed for OpenCFD OpenFOAM v2606.
+references:
+  - type: article
+    title: "A paraboloid fitting technique for calculating curvature from piecewise-linear interface reconstructions on 3D unstructured meshes"
+    authors:
+      - given-names: Z.
+        family-names: Jibben
+      - given-names: N. N.
+        family-names: Carlson
+      - given-names: M. M.
+        family-names: Francois
+    journal: Computers & Mathematics with Applications
+    year: 2019
+    volume: 78
+    issue: 2
+    start: 643
+    end: 653
+    doi: 10.1016/j.camwa.2018.09.009

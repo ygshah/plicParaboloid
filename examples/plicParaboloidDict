@@ -1,0 +1,28 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     |
+    \\  /    A nd           | www.openfoam.com
+     \\/     M anipulation  |
+-------------------------------------------------------------------------------
+    Copyright (C) 2026 Yash Girish Shah
+\*---------------------------------------------------------------------------*/
+
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      plicParaboloidDict;
+}
+reconstructionScheme    isoAlpha;
+nAlphaSmoothCurvature   0;
+writePlicPolygons       false;
+minNormalDot            0.05;
+minScaledArea           1e-14;
+planeTolerance          1e-8;
+rankTolerance           1e-12;
+maxCondition            1e10;
+rejectObliqueStencil    true;
+
+// ************************************************************************* //
