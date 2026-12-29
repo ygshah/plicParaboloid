@@ -8,6 +8,8 @@ authors:
     orcid: "https://orcid.org/0000-0002-8025-489X"
 version: "0.1.0"
 date-released: "2026-12-29"
+doi: 10.5281/zenodo.25763734
+repository-code: "https://github.com/ygshah/plicParaboloid"
 license: GPL-3.0-or-later
 abstract: >-
   plicParaboloid is an open-source implementation of the paraboloid

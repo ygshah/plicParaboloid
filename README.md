@@ -1,5 +1,7 @@
 # Jibben-style PLIC paraboloid curvature for OpenCFD OpenFOAM v2606
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25763732.svg)](https://doi.org/10.5281/zenodo.25763732)
+
 This package estimates interface curvature by fitting a paraboloid to
 reconstructed PLIC polygons using polygon-integral least squares. It provides
 an OpenFOAM library for solver integration and a post-processing utility for
